@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buena Facha — Curaduría de Estilo Masculino en México</title>
+  <meta name="description" content="Buena Facha es un proyecto digital de estilo masculino y curaduría de outfits en México. Descubre combinaciones versátiles y accede a enlaces directos de compra mediante nuestras redes oficiales." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- META DOMAIN VERIFICATION: Pega aquí la meta-etiqueta de Meta Business Manager cuando verifiques tu dominio -->
+  <!-- <meta name="facebook-domain-verification" content="REEMPLAZA_CON_TU_CODIGO_DE_META" /> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f7f5f0;
+      --surface: #ffffff;
+      --surface-alt: #efece5;
+      --ink: #161616;
+      --ink-muted: #55524c;
+      --accent: #8c6a43;
+      --accent-dark: #6f5130;
+      --border: #e2ddd3;
+      --radius: 12px;
+      --max-w: 1080px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(247, 245, 240, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 20px;
+    }
+
+    .brand {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 88px 0 72px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(2.5rem, 5vw, 3.8rem);
+      line-height: 1.08;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 20px;
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--ink-muted);
+      max-width: 560px;
+      margin-bottom: 32px;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--ink);
+      color: #ffffff;
+      border: 1px solid var(--ink);
+    }
+
+    .btn-primary:hover {
+      background: #2e2e2e;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--ink);
+    }
+
+    .btn-secondary:hover {
+      background: var(--ink);
+      color: #ffffff;
+    }
+
+    .hero-card {
+      background: var(--ink);
+      color: #f7f5f0;
+      padding: 36px 32px;
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      box-shadow: 0 18px 40px rgba(22, 22, 22, 0.08);
+    }
+
+    .hero-card-label {
+      font-size: 0.74rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #c8ad8d;
+      font-weight: 600;
+    }
+
+    .hero-card h2 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.9rem;
+      line-height: 1.2;
+      font-weight: 600;
+    }
+
+    .hero-card p {
+      font-size: 0.94rem;
+      color: #d6d2c9;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .metric-val {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #ffffff;
+      display: block;
+    }
+
+    .metric-label {
+      font-size: 0.8rem;
+      color: #b7b2a8;
+    }
+
+    /* Sections */
+    section {
+      padding: 72px 0;
+    }
+
+    .section-header {
+      max-width: 660px;
+      margin-bottom: 40px;
+    }
+
+    .section-title {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      color: var(--ink-muted);
+      font-size: 1rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .card-num {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    /* How it works */
+    .band {
+      background: var(--surface-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .steps-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .step-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .step-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-dark);
+      background: #f2ebe1;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    /* Policy Section */
+    .policy-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 40px;
+    }
+
+    .lang-tabs {
+      display: inline-flex;
+      background: var(--surface-alt);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--ink);
+      color: #ffffff;
+    }
+
+    .policy-pane {
+      display: none;
+    }
+
+    .policy-pane.active {
+      display: block;
+    }
+
+    .policy-meta {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+    }
+
+    .policy-block {
+      margin-bottom: 22px;
+    }
+
+    .policy-block h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--ink);
+    }
+
+    .policy-block p,
+    .policy-block li {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    .policy-block ul {
+      padding-left: 20px;
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .deletion-callout {
+      background: #f9f6f0;
+      border-left: 3px solid var(--accent);
+      padding: 18px 20px;
+      border-radius: 0 8px 8px 0;
+      margin-top: 12px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--ink);
+      color: #d6d2c9;
+      padding: 56px 0 40px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-brand {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #c8ad8d;
+      margin-bottom: 14px;
+    }
+
+    .footer-col p,
+    .footer-col li {
+      font-size: 0.9rem;
+      color: #cfcac0;
+      margin-bottom: 8px;
+      list-style: none;
+    }
+
+    .footer-col a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: #a6a197;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid,
+      .grid-3,
+      .steps-list,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 56px 0 48px;
+      }
+
+      .nav-links {
+        gap: 14px;
+        font-size: 0.84rem;
+      }
+
+      .policy-wrap {
+        padding: 24px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">Buena Facha</a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#curaduria">Curaduría</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#privacidad">Privacidad y Datos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Estilo Masculino · México</span>
+          <h1>Outfits pensados para vestir bien sin complicarte.</h1>
+          <p class="hero-lead">
+            En <strong>Buena Facha</strong> curamos combinaciones de ropa masculina versátiles y atemporales, seleccionando prendas disponibles en México para que encuentres cada pieza en segundos desde nuestras cuentas oficiales.
+          </p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="https://www.instagram.com/buena.facha.mx" target="_blank" rel="noopener noreferrer">
+              Seguir en Instagram
+            </a>
+            <a class="btn btn-secondary" href="https://www.facebook.com/buena.facha.oficial" target="_blank" rel="noopener noreferrer">
+              Visitar en Facebook
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Resumen editorial">
+          <span class="hero-card-label">Editorial &amp; Catálogo Digital</span>
+          <h2>De la inspiración al enlace directo por mensaje.</h2>
+          <p>
+            Publicamos looks completos con foco en fit, paleta neutra y relación calidad-precio. Comenta la palabra clave de cualquier publicación y nuestro asistente oficial te envía los enlaces de la colección a tu bandeja.
+          </p>
+          <div class="hero-metrics">
+            <div>
+              <span class="metric-val">100%</span>
+              <span class="metric-label">Prendas disponibles en México</span>
+            </div>
+            <div>
+              <span class="metric-val">DM</span>
+              <span class="metric-label">Respuesta inmediata bajo demanda</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Curaduría -->
+    <section id="curaduria">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Qué hacemos</span>
+          <h2 class="section-title">Curaduría práctica para el guardarropa diario</h2>
+          <p class="section-desc">
+            Filtramos opciones de vestir casual, smart-casual y urbano para ahorrarte horas de búsqueda en tiendas en línea.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h3>Combinaciones listas para usar</h3>
+            <p>
+              Cada publicación presenta un look completo con equilibrio de tonos, capas y calzado pensados para el día a día, oficina relajada o salida nocturna.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">02</span>
+            <h3>Selección local y transparente</h3>
+            <p>
+              Enlazamos únicamente a marketplaces confiables con envío en México (como Mercado Libre México), indicando con transparencia nuestro uso de enlaces de afiliado.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">03</span>
+            <h3>Asistencia automatizada oficial</h3>
+            <p>
+              Utilizamos la API oficial de Meta para responder de forma privada y puntual únicamente cuando un usuario comenta la palabra clave en una de nuestras publicaciones.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section id="como-funciona" class="band">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Interacción oficial</span>
+          <h2 class="section-title">Cómo funciona nuestro envío de enlaces por DM</h2>
+          <p class="section-desc">
+            Todo mensaje privado es estrictamente iniciado por el usuario. Nunca enviamos mensajes masivos ni promociones no solicitadas.
+          </p>
+        </div>
+
+        <div class="steps-list">
+          <div class="step-box">
+            <span class="step-badge">Paso 1</span>
+            <h3>Explora un look</h3>
+            <p>
+              Encuentra un outfit en nuestras cuentas oficiales de Instagram o Facebook e identifica la palabra clave indicada en la descripción.
+            </p>
+          </div>
+
+          <div class="step-box">
+            <span class="step-badge">Paso 2</span>
+            <h3>Comenta la palabra clave</h3>
+            <p>
+              Deja un comentario con la palabra clave en la publicación para solicitar la lista de prendas del look.
+            </p>
+          </div>
+
+          <div class="step-box">
+            <span class="step-badge">Paso 3</span>
+            <h3>Recibe el enlace privado</h3>
+            <p>
+              Nuestro sistema oficial te responde con un único mensaje directo (Instagram DM o Messenger) con el enlace a la colección solicitada.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Política de Privacidad y Eliminación de Datos -->
+    <section id="privacidad">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Transparencia y Cumplimiento</span>
+          <h2 class="section-title">Política de Privacidad y Eliminación de Datos</h2>
+          <p class="section-desc">
+            Información sobre el tratamiento de datos en nuestras integraciones oficiales con Instagram y Facebook (disponible en español e inglés).
+          </p>
+        </div>
+
+        <div class="policy-wrap" id="eliminacion-datos">
+          <div class="lang-tabs" role="tablist" aria-label="Idioma de la política">
+            <button class="lang-btn active" id="btn-es" type="button" role="tab" aria-selected="true" onclick="setPolicyLang('es')">Español</button>
+            <button class="lang-btn" id="btn-en" type="button" role="tab" aria-selected="false" onclick="setPolicyLang('en')">English</button>
+          </div>
+
+          <!-- Español -->
+          <div id="policy-es" class="policy-pane active" role="tabpanel">
+            <p class="policy-meta"><strong>Última actualización:</strong> 10 de diciembre de 2026 · <strong>Responsable:</strong> Oscar Gómez Serrano (Buena Facha), Tecámac, Estado de México, México.</p>
+
+            <div class="policy-block">
+              <h3>1. Quiénes somos</h3>
+              <p>
+                Buena Facha es un proyecto digital de estilo masculino y curaduría de outfits operado en México por <strong>Oscar Gómez Serrano</strong> a través de nuestras cuentas oficiales en Instagram y Facebook. Esta política describe cómo procesamos la información cuando interactúas con nuestras publicaciones y utilizas nuestro sistema automatizado de respuestas por mensaje directo (DM).
+              </p>
+            </div>
+
+            <div class="policy-block">
+              <h3>2. Información que procesamos</h3>
+              <p>
+                Cuando comentas una palabra clave específica en una de nuestras publicaciones oficiales para solicitar enlaces de prendas, nuestro sistema recibe únicamente los datos mínimos proporcionados por la API oficial de Meta:
+              </p>
+              <ul>
+                <li>Identificador de usuario de plataforma (Instagram Scoped ID o Facebook Page-Scoped ID) y nombre de usuario público.</li>
+                <li>Texto del comentario, identificador del comentario e identificador de la publicación comentada.</li>
+                <li>Fecha y hora de la interacción.</li>
+              </ul>
+              <p style="margin-top: 8px;">No recopilamos contraseñas, datos bancarios, domicilios ni información personal sensible.</p>
+            </div>
+
+            <div class="policy-block">
+              <h3>3. Finalidad del tratamiento</h3>
+              <ul>
+                <li>Verificar si tu comentario contiene la palabra clave solicitada en la publicación.</li>
+                <li>Enviarte un único mensaje privado (Instagram DM o Facebook Messenger) con los enlaces a los productos o colecciones solicitados.</li>
+                <li>Publicar una breve respuesta pública debajo de tu comentario confirmando el envío del enlace.</li>
+              </ul>
+              <p style="margin-top: 8px;">Nunca enviamos mensajes masivos, spam ni comunicaciones promocionales no solicitadas.</p>
+            </div>
+
+            <div class="policy-block">
+              <h3>4. Retención y enlaces de terceros</h3>
+              <p>
+                El procesamiento de eventos se realiza en tiempo real. No vendemos, alquilamos ni compartimos datos personales con terceros. Los registros técnicos de ejecución se conservan únicamente de forma temporal para monitoreo de errores y se depuran periódicamente. Nuestros mensajes incluyen enlaces de afiliados hacia plataformas externas (como Mercado Libre México), regidas por sus propias políticas de privacidad.
+              </p>
+            </div>
+
+            <div class="policy-block">
+              <h3>5. Instrucciones de eliminación de datos de usuario (User Data Deletion)</h3>
+              <div class="deletion-callout">
+                <p>Puedes solicitar la eliminación total de cualquier registro técnico asociado a tu interacción en cualquier momento:</p>
+                <ul>
+                  <li><strong>Opción A — Correo electrónico:</strong> Escribe a <a href="mailto:oscargmzser@gmail.com"><strong>oscargmzser@gmail</strong></a> con el asunto <em>"Eliminación de datos — Buena Facha"</em> indicando tu usuario de Instagram o Facebook. Eliminaremos cualquier registro técnico asociado y confirmaremos en un máximo de 72 horas hábiles.</li>
+                  <li><strong>Opción B — Desde tu cuenta de Meta:</strong> Gestiona o revoca permisos desde Facebook (Configuración y privacidad &gt; Configuración &gt; Aplicaciones y sitios web) o Instagram (Configuración y actividad &gt; Permisos del sitio web &gt; Aplicaciones y sitios web).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- English -->
+          <div id="policy-en" class="policy-pane" role="tabpanel">
+            <p class="policy-meta"><strong>Last Updated:</strong> December 10, 2026 · <strong>Operator:</strong> Oscar Gómez Serrano (Buena Facha), Tecámac, Estado de México, Mexico.</p>
+
+            <div class="policy-block">
+              <h3>1. Overview</h3>
+              <p>
+                Buena Facha is a men's fashion and outfit curation digital project operated in Mexico by <strong>Oscar Gómez Serrano</strong> through our official Instagram and Facebook accounts. This Privacy Policy explains how we process information when you interact with our posts and use our automated comment-to-DM response system.
+              </p>
+            </div>
+
+            <div class="policy-block">
+              <h3>2. Information We Process</h3>
+              <p>
+                When you comment a trigger keyword on one of our official posts to request product links, our backend receives only the minimal data provided through the official Meta Graph API needed to fulfill your request:
+              </p>
+              <ul>
+                <li>Platform-scoped user ID (Instagram Scoped ID or Facebook Page-Scoped ID) and public username.</li>
+                <li>Comment text, comment ID, and the ID of the post you commented on.</li>
+                <li>Timestamp of the interaction.</li>
+              </ul>
+              <p style="margin-top: 8px;">We do not collect passwords, payment details, physical addresses, or sensitive personal data.</p>
+            </div>
+
+            <div class="policy-block">
+              <h3>3. How We Use This Information</h3>
+              <ul>
+                <li>Check whether your comment contains the trigger keyword specified in the post.</li>
+                <li>Send you a single, user-initiated Private Reply (Instagram DM or Facebook Messenger) containing the outfit or product collection links you requested.</li>
+                <li>Post a brief public reply under your comment confirming that the links were sent to your inbox.</li>
+              </ul>
+              <p style="margin-top: 8px;">We never send unsolicited, bulk, or promotional broadcasts. Every private reply is strictly reactive to an explicit user comment.</p>
+            </div>
+
+            <div class="policy-block">
+              <h3>4. Retention &amp; Third-Party Links</h3>
+              <p>
+                Comment events are processed in real time. We do not sell, rent, or share user data with third parties. Technical logs are kept temporarily solely for troubleshooting and are purged periodically. Messages may contain affiliate links to third-party marketplaces (such as Mercado Libre México), which operate under their own privacy policies.
+              </p>
+            </div>
+
+            <div class="policy-block">
+              <h3>5. User Data Deletion Instructions</h3>
+              <div class="deletion-callout">
+                <p>You may request the deletion of any technical records associated with your interaction at any time:</p>
+                <ul>
+                  <li><strong>Option A — Email Request:</strong> Send an email to <a href="mailto:oscargmzser@gmail.com"><strong>oscargmzser@gmail.com</strong></a> with the subject line <em>"Data Deletion Request — Buena Facha"</em> and your Instagram or Facebook username. We will delete all associated technical logs and confirm completion within 72 business hours.</li>
+                  <li><strong>Option B — Manage Permissions via Meta:</strong> Review or revoke app permissions in Facebook (Settings &amp; Privacy &gt; Settings &gt; Apps and Websites) or Instagram (Settings and Activity &gt; Website Permissions &gt; Apps and Websites).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Legal (Clave para Verificación del Negocio en Meta) -->
+  <footer id="contacto">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Buena Facha</div>
+          <p>
+            Curaduría editorial de moda masculina y outfits en México. Divulgación: algunas publicaciones incluyen enlaces de afiliado hacia tiendas de terceros sin costo adicional para ti.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Canales oficiales</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/buena.facha.mx" target="_blank" rel="noopener noreferrer">Instagram oficial</a></li>
+            <li><a href="https://www.facebook.com/buena.facha.oficial" target="_blank" rel="noopener noreferrer">Página de Facebook</a></li>
+            <li><a href="#privacidad">Política de Privacidad</a></li>
+            <li><a href="#eliminacion-datos">Eliminación de Datos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Información del titular</h4>
+          <p><strong>Titular / Razón social:</strong> Oscar Gómez Serrano</p>
+          <p><strong>Ubicación:</strong> Ojo de Agua, Tecámac, Estado de México, México</p>
+          <p><strong>Contacto:</strong> <a href="mailto:oscargmzser@gmail.com">oscargmzser@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Buena Facha · Operado por Oscar Gómez Serrano. Todos los derechos reservados.</span>
+        <span>México</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function setPolicyLang(lang) {
+      document.getElementById("policy-es").classList.toggle("active", lang === "es");
+      document.getElementById("policy-en").classList.toggle("active", lang === "en");
+      document.getElementById("btn-es").classList.toggle("active", lang === "es");
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+      document.getElementById("btn-es").setAttribute("aria-selected", lang === "es");
+      document.getElementById("btn-en").setAttribute("aria-selected", lang === "en");
+    }
+  </script>
+</body>
+</html>
